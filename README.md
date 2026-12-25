@@ -31,6 +31,20 @@ Curious about data, tech, and how systems perform. With a background in digital 
 
 ## 📂 Featured Projects
 
+### 📺 Heated Rivalry: The Economics of Obsession
+
+An independent study of how attention to a television series built, lasted and reached books, music, hockey and fashion.
+
+- Compared a year of Wikipedia article views and Google search interest with published viewing and sales figures
+- Built a DuckDB dataset with Python and SQL, with tests that check the report's figures
+- Presented the results in four Power BI dashboards, a 35-page report and a website
+
+**Focus:** `Python` · `SQL` · `DuckDB` · `Power BI` · `Audience Research`
+
+🔗 [Read the report](https://reggiemagtibay.github.io/heated-rivalry/) · [View Project](https://github.com/reggiemagtibay/heated-rivalry)
+
+---
+
 ### 🏋️ Athlete Recovery & Biometric Performance Intelligence Analysis
 
 Performed end-to-end Databricks SQL analytics on wearable biometric and athlete recovery data to evaluate physiological readiness, recovery sustainability, behavioral stress impacts, and overtraining risks across 8K+ athlete performance records.
