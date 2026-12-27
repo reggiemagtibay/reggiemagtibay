@@ -1,101 +1,65 @@
-<div align="center">
+<img src="assets/editorial/masthead.webp" width="896" alt="REGGIE. — Reginald Magtibay. Research, data and analytics, digital strategy. Strategy, data &amp; digital culture. I use data to understand what people do and why it matters.">
 
-# REGGIE.
+**Reginald Magtibay** · [Portfolio](https://reginald-magtibay-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/reggiemagtibay/) · [Published research](https://doi.org/10.1108/CCIJ-04-2024-0072) · [ORCID](https://orcid.org/0009-0009-5399-0144)
 
-**Reginald Magtibay · Research, Data & Digital Strategy**
+## What I do.
 
-I study people, markets and digital culture — turning evidence into insights, stories and decisions.
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/capabilities-dark.webp"><img src="assets/editorial/capabilities.webp" width="896" alt="Research and insight: consumer research, survey design, content analysis, quantitative methods, PLS-SEM. Data and analytics: business intelligence, data modeling, visualization, marketing performance analysis. Digital strategy: audience and content strategy, regional campaigns, SEO, marketing intelligence."></picture>
 
-<a href="https://reginald-magtibay-portfolio.pages.dev/"><img alt="Professional portfolio" src="https://img.shields.io/badge/PORTFOLIO-B8230F?style=for-the-badge&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/reggiemagtibay/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-1B1416?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://doi.org/10.1108/CCIJ-04-2024-0072"><img alt="Published research" src="https://img.shields.io/badge/PUBLISHED_RESEARCH-1B1416?style=for-the-badge&logoColor=white"></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/core-tools-dark.webp"><img src="assets/editorial/core-tools.webp" width="896" alt="Power BI and DAX, SQL, Excel, Power Query, Databricks, SPSS."></picture>
 
-</div>
+**Technology & automation** — supporting tools and AI-assisted methods
 
----
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/editorial/supporting-tools-dark.webp"><img src="assets/editorial/supporting-tools.webp" width="896" alt="Python, DuckDB, n8n, HubSpot, AI-assisted workflows."></picture>
 
-### FEATURED INVESTIGATION · 2026
+## Featured research.
 
-<a href="https://reggiemagtibay.github.io/heated-rivalry/">
-  <img src="https://raw.githubusercontent.com/reggiemagtibay/heated-rivalry/main/site/assets/img/share.png" alt="Heated Rivalry: The Economics of Obsession — Anatomy of a cultural and commercial phenomenon" width="100%">
-</a>
+<a href="https://reggiemagtibay.github.io/heated-rivalry/"><img src="assets/editorial/heated-rivalry.webp" width="896" alt="Heated Rivalry: The Economics of Obsession. Independent research, 2026. Actual portraits of Hudson Williams and Connor Storrie, cropped and color-graded. Anatomy of a cultural and commercial phenomenon."></a>
 
-**Heated Rivalry: The Economics of Obsession**
+[Read the investigation](https://reggiemagtibay.github.io/heated-rivalry/) · [Full report](https://reggiemagtibay.github.io/heated-rivalry/season-1/report/) · [Data, methods & code](https://github.com/reggiemagtibay/heated-rivalry)
 
-What happens when a television series becomes a cultural and commercial phenomenon? An independent investigation of attention, audience behavior and markets, supported by a full report, four Power BI dashboards and documented data workflows.
+<sub>Photos: <a href="https://commons.wikimedia.org/wiki/File:Hudson_Williams_at_2026_Toronto_International_Film_Festival_-_%22YAGA%22_Premiere_16-2.jpg">Gabriel Hutchinson / WikiPortraits (Williams)</a> · <a href="https://commons.wikimedia.org/wiki/File:Connor_Storrie_photo_by_Tara_Taralynn.jpg">Tara Taralynn (Storrie)</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Cropped and color-graded. Separate events; no endorsement implied.</sub>
 
-[Read the investigation ↗](https://reggiemagtibay.github.io/heated-rivalry/) · [Explore the repository ↗](https://github.com/reggiemagtibay/heated-rivalry)
+## Selected work.
 
----
+<a href="https://github.com/reggiemagtibay/macklemore-online-backlash-analysis"><img src="assets/editorial/macklemore.webp" width="400" alt="INDEPENDENT RESEARCH Macklemore, Palestine and the Limits of Online Backlash Beyond the noise, outrage and assumptions of a divided internet. 1,020 comments · Content analysis · Power BI Explore project ↗"></a> <a href="https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans"><img src="assets/editorial/virtual-humans.webp" width="400" alt="PUBLISHED RESEARCH Anthropomorphism and diversity in virtual humans What makes a virtual human feel trustworthy? 258 Gen Z respondents · PLS-SEM Explore project ↗"></a>
 
-### SELECTED WORK
+<a href="https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis"><img src="assets/editorial/ms-rachel.webp" width="400" alt="MEDIA FRAMING / 40 ARTICLES 65 % of sampled headlines foregrounded conflict. 95% of article bodies were protective or contextual. INDEPENDENT RESEARCH Conflict in the headline, context in the story. Ms. Rachel’s social advocacy and the headline–body gap. Media framing · Content analysis · Power BI Explore project ↗"></a> <a href="https://reginald-magtibay-portfolio.pages.dev/work/porter-voice-collective"><img src="assets/editorial/porter-voice.webp" width="400" alt="MARKETING ANALYTICS The Porter Voice Collective Which stories connect with people, and where? Cross-platform reporting · Power BI Explore project ↗"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/reggiemagtibay/macklemore-online-backlash-analysis"><img src="https://raw.githubusercontent.com/reggiemagtibay/macklemore-online-backlash-analysis/main/01-overview.jpg" alt="Macklemore online backlash analytical dashboard" width="100%"></a>
-<br><strong>Macklemore, Palestine and the Limits of Online Backlash</strong>
-<br><sub>RESEARCH & INSIGHT · 2026</sub>
-<p>What does online backlash really represent? A content analysis of a purposive sample of 1,020 comments.</p>
-<a href="https://github.com/reggiemagtibay/macklemore-online-backlash-analysis">Explore project ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis"><img src="https://raw.githubusercontent.com/reggiemagtibay/ms-rachel-media-framing-analysis/main/01_executive_overview.jpg" alt="Ms. Rachel media framing analytical dashboard" width="100%"></a>
-<br><strong>Conflict in the Headline, Context in the Story</strong>
-<br><sub>MEDIA RESEARCH · 2026</sub>
-<p>A purposive sample of 40 articles examining how headlines and reporting frame Ms. Rachel's advocacy.</p>
-<a href="https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis">Explore project ↗</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/reggiemagtibay/retail-profitability-analysis"><img src="https://raw.githubusercontent.com/reggiemagtibay/retail-profitability-analysis/main/page1-overview.jpg" alt="Retail profitability Power BI overview" width="100%"></a>
-<br><strong>Retail Profitability & Discount Impact</strong>
-<br><sub>DATA & ANALYTICS · 2026</sub>
-<p>SQL and Power BI exploration of profitability using a Superstore practice dataset.</p>
-<a href="https://github.com/reggiemagtibay/retail-profitability-analysis">Explore project ↗</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio"><img src="https://raw.githubusercontent.com/reggiemagtibay/reginald-magtibay-portfolio/main/public/images/northstar/northstar-home-cover.jpg" alt="Northstar Digital Studio workflow case study cover" width="100%"></a>
-<br><strong>Northstar Digital Studio</strong>
-<br><sub>STRATEGY & AUTOMATION · 2026</sub>
-<p>An AI-assisted lead qualification and CRM automation case study, tested with synthetic scenarios.</p>
-<a href="https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio">Explore case study ↗</a>
-</td>
-</tr>
-</table>
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/be-bitesmart"><img src="assets/editorial/be-bitesmart.webp" width="400" alt="DIGITAL STRATEGY Be BiteSmart A parent-first strategy for safer interactions between children and dogs. User journeys · Content strategy Explore project ↗"></a> <a href="https://reginald-magtibay-portfolio.pages.dev/work/ai-social-media-intelligence-monitor"><img src="assets/editorial/media-monitor.webp" width="400" alt="AI &amp; AUTOMATION AI Social &amp; Media Intelligence Monitor From scattered conversations to structured intelligence. n8n · Gemini AI · Social listening Explore project ↗"></a>
 
-### EXPLORE MY WORK
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio"><img src="assets/editorial/northstar.webp" width="896" alt="AI &amp; AUTOMATION Northstar Digital Studio Lead qualification and CRM automation with human oversight. n8n · HubSpot · AI-assisted workflows Explore project ↗"></a>
 
-**Research & Insight**  
-[Peer-reviewed publication](https://doi.org/10.1108/CCIJ-04-2024-0072) · [Virtual humans research](https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans) · [Independent media investigations](https://github.com/reggiemagtibay?tab=repositories)
+**Project links:** [Macklemore, Palestine and the Limits of Online Backlash](https://github.com/reggiemagtibay/macklemore-online-backlash-analysis) · [Anthropomorphism and diversity in virtual humans](https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans) · [Conflict in the headline, context in the story.](https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis) · [The Porter Voice Collective](https://reginald-magtibay-portfolio.pages.dev/work/porter-voice-collective) · [Be BiteSmart](https://reginald-magtibay-portfolio.pages.dev/work/be-bitesmart) · [AI Social & Media Intelligence Monitor](https://reginald-magtibay-portfolio.pages.dev/work/ai-social-media-intelligence-monitor) · [Northstar Digital Studio](https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio)
 
-**Data & Analytics**  
-[Porter Voice Collective](https://reginald-magtibay-portfolio.pages.dev/work/porter-voice-collective) · [Retail profitability](https://github.com/reggiemagtibay/retail-profitability-analysis) · [Global imports](https://github.com/reggiemagtibay/global-imports-analysis)
+[More regional marketing work](https://reginald-magtibay-portfolio.pages.dev/work/digital-marketing)
 
-**Strategy & Marketing**  
-[Be BiteSmart](https://reginald-magtibay-portfolio.pages.dev/work/be-bitesmart) · [Regional marketing](https://reginald-magtibay-portfolio.pages.dev/work/digital-marketing) · [AI & media intelligence](https://reginald-magtibay-portfolio.pages.dev/work/ai-social-media-intelligence-monitor) · [Marketing automation](https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio)
+## Credentials.
 
-<details>
-<summary><strong>Earlier analytics projects</strong></summary>
+**MSc Marketing (Digital Marketing)** — Distinction, University of Brighton, 2023.
 
-- [Athlete recovery](https://github.com/reggiemagtibay/athlete-recovery-biometric-performance-intelligence-analysis) — synthetic wearable data
-- [Fleet profitability](https://github.com/reggiemagtibay/fleet-profitability-supply-chain-logistics-analysis) — simulated logistics data
-- [Wildlife donations](https://github.com/reggiemagtibay/wildlife-donation-analysis) — synthetic charity data
-- [Global breast cancer outcomes](https://github.com/reggiemagtibay/global-breast-cancer-analysis) — secondary dataset
-- [Global imports](https://github.com/reggiemagtibay/global-imports-analysis) — original source not yet documented
+First-author peer-reviewed research, *Corporate Communications: An International Journal* (2025). [Read publication](https://doi.org/10.1108/CCIJ-04-2024-0072).
+
+**Professional certificates** · IBM SkillsBuild Data Analytics · [Databricks Fundamentals Accreditation](https://credentials.databricks.com/2c6c1a79-d097-4a14-ab8e-a66a77e58cbe) · [Google Analytics Skillshop](https://skillshop.credential.net/ee25d3d8-b217-4f98-b708-b7af6efb921e)
+
+<details><summary>Earlier analytical and practice projects</summary>
+
+<ul><li><a href="https://github.com/reggiemagtibay/retail-profitability-analysis">Retail profitability</a> — sample dataset</li><li><a href="https://github.com/reggiemagtibay/fleet-profitability-supply-chain-logistics-analysis">Fleet profitability</a> — simulated data</li><li><a href="https://github.com/reggiemagtibay/athlete-recovery-biometric-performance-intelligence-analysis">Athlete recovery</a> — synthetic data</li><li><a href="https://github.com/reggiemagtibay/wildlife-donation-analysis">Wildlife donations</a> — synthetic data</li><li><a href="https://github.com/reggiemagtibay/global-breast-cancer-analysis">Global breast cancer outcomes</a> — secondary dataset</li><li><a href="https://github.com/reggiemagtibay/global-imports-analysis">Global imports</a> — source not yet documented</li></ul>
 
 </details>
 
----
+<details>
+<summary>Image credits and methods</summary>
 
-<div align="center">
+- Heated Rivalry: Gabriel Hutchinson / WikiPortraits and Tara Taralynn / TKA201, via Wikimedia Commons (sources above). The modified portraits and composite artwork incorporating them remain CC BY-SA 4.0.
+- Macklemore: [Macklemore at Lollapalooza, timlukask](https://commons.wikimedia.org/wiki/File:Macklemore-Lollapalooza-timlukask.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped; editorial context, not a photo of the specific event analyzed. The adapted cover remains CC BY-SA 4.0.
+- Virtual humans: [existing portfolio photograph, Unsplash](https://images.unsplash.com/photo-1535223289827-42f1e9919769).
+- Porter Voice Collective: [Yana Druzhinina / Unsplash](https://unsplash.com/photos/zvMD7EfVjFI), existing portfolio photograph.
+- Be BiteSmart: [PNW Production / Pexels](https://www.pexels.com/photo/happy-mother-and-child-playing-with-their-pet-dog-7677733/).
+- Media monitor and Northstar: artwork from the respective existing portfolio case studies.
+- Ms. Rachel: original typographic artwork using findings from the linked research, based on a sample of 40 articles.
+- Python, DuckDB and automation tools are supporting capabilities used in documented projects, including AI-assisted workflows.
 
-**MSc Marketing (Digital Marketing), with Distinction**  
-University of Brighton
+</details>
 
-First-author research in *Corporate Communications: An International Journal* (2025).
-
-[Explore my portfolio ↗](https://reginald-magtibay-portfolio.pages.dev/)
-
-</div>
+<sub>REGGIE. / 2026 · <a href="https://reginald-magtibay-portfolio.pages.dev/">Portfolio</a></sub>
