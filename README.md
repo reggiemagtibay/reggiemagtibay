@@ -2,7 +2,7 @@
 
 # Strategy, data & digital culture.
 
-I use data to understand what people do and why it matters.
+**Reginald Magtibay.** I use data to understand what people do and why it matters.
 
 [Portfolio](https://reginald-magtibay-portfolio.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/reggiemagtibay/) · [Published research](https://doi.org/10.1108/CCIJ-04-2024-0072) · [ORCID](https://orcid.org/0009-0009-5399-0144)
 
@@ -22,7 +22,7 @@ I use data to understand what people do and why it matters.
 
 <a href="https://reggiemagtibay.github.io/heated-rivalry/"><img src="assets/editorial-v2/heated-rivalry.webp" width="100%" alt="Hudson Williams and Connor Storrie in an editorial portrait diptych; monochrome and burgundy."></a>
 
-### [Heated Rivalry: The Economics of Obsession](https://reggiemagtibay.github.io/heated-rivalry/)
+### Heated Rivalry: The Economics of Obsession
 
 Anatomy of a cultural and commercial phenomenon — tracing attention across entertainment, books, music, hockey and fashion.
 
@@ -34,52 +34,66 @@ Anatomy of a cultural and commercial phenomenon — tracing attention across ent
 
 <p><a href="https://github.com/reggiemagtibay/macklemore-online-backlash-analysis"><img align="left" src="assets/editorial-v2/macklemore.webp" width="390" alt="Macklemore performing onstage with a Palestinian flag in the audience"></a>
 <sub>INDEPENDENT RESEARCH</sub><br>
-<strong><a href="https://github.com/reggiemagtibay/macklemore-online-backlash-analysis">Macklemore, Palestine and the Limits of Online Backlash</a></strong><br><br>
+<strong>Macklemore, Palestine and the Limits of Online Backlash</strong><br><br>
 Beyond the noise, outrage and assumptions of a divided internet.<br><br>
-<sub>1,020 comments · Content analysis · Power BI</sub></p>
+<sub>1,020 comments · Content analysis · Power BI</sub><br>
+<a href="https://github.com/reggiemagtibay/macklemore-online-backlash-analysis">Explore project</a></p>
 <br clear="all">
+<br>
 
 <p><a href="https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans"><img align="left" src="assets/editorial-v2/virtual-humans.webp" width="390" alt="Person with a VR headset"></a>
 <sub>PUBLISHED RESEARCH</sub><br>
-<strong><a href="https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans">Anthropomorphism and Diversity in Virtual Humans</a></strong><br><br>
+<strong>Anthropomorphism and Diversity in Virtual Humans</strong><br><br>
 What makes a virtual human feel trustworthy?<br><br>
-<sub>258 Gen Z respondents · PLS-SEM</sub></p>
+<sub>258 Gen Z respondents · PLS-SEM</sub><br>
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans">Explore project</a></p>
 <br clear="all">
+<br>
 
 <p><a href="https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis"><img align="left" src="assets/editorial-v2/ms-rachel.webp" width="390" alt="65% of sampled headlines foregrounded conflict"></a>
 <sub>INDEPENDENT RESEARCH</sub><br>
-<strong><a href="https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis">Conflict in the Headline, Context in the Story</a></strong><br><br>
+<strong>Conflict in the Headline, Context in the Story</strong><br><br>
 Ms. Rachel’s social advocacy and the headline–body gap.<br><br>
-<sub>40 articles · Media framing · Power BI</sub></p>
+<sub>40 articles · Media framing · Power BI</sub><br>
+<a href="https://github.com/reggiemagtibay/ms-rachel-media-framing-analysis">Explore project</a></p>
 <br clear="all">
+<br>
 
 <p><a href="https://reginald-magtibay-portfolio.pages.dev/work/porter-voice-collective"><img align="left" src="assets/editorial-v2/porter.webp" width="390" alt="Mountain landscape, Porter Voice Collective editorial image"></a>
 <sub>MARKETING ANALYTICS</sub><br>
-<strong><a href="https://reginald-magtibay-portfolio.pages.dev/work/porter-voice-collective">The Porter Voice Collective</a></strong><br><br>
+<strong>The Porter Voice Collective</strong><br><br>
 Which stories connect with people, and where?<br><br>
-<sub>Cross-platform reporting · Power BI</sub></p>
+<sub>Cross-platform reporting · Power BI</sub><br>
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/porter-voice-collective">Explore project</a></p>
 <br clear="all">
+<br>
 
 <p><a href="https://reginald-magtibay-portfolio.pages.dev/work/be-bitesmart"><img align="left" src="assets/editorial-v2/bite.webp" width="390" alt="Parent and child with a family dog"></a>
 <sub>DIGITAL STRATEGY</sub><br>
-<strong><a href="https://reginald-magtibay-portfolio.pages.dev/work/be-bitesmart">Be BiteSmart</a></strong><br><br>
+<strong>Be BiteSmart</strong><br><br>
 A parent-first strategy for safer interactions between children and dogs.<br><br>
-<sub>User journeys · Content strategy</sub></p>
+<sub>User journeys · Content strategy</sub><br>
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/be-bitesmart">Explore project</a></p>
 <br clear="all">
+<br>
 
 <p><a href="https://reginald-magtibay-portfolio.pages.dev/work/ai-social-media-intelligence-monitor"><img align="left" src="assets/editorial-v2/monitor.webp" width="390" alt="Person observing projected media"></a>
 <sub>AI &amp; AUTOMATION</sub><br>
-<strong><a href="https://reginald-magtibay-portfolio.pages.dev/work/ai-social-media-intelligence-monitor">AI Social &amp; Media Intelligence Monitor</a></strong><br><br>
+<strong>AI Social &amp; Media Intelligence Monitor</strong><br><br>
 From scattered conversations to structured intelligence.<br><br>
-<sub>n8n · Gemini AI · Social listening</sub></p>
+<sub>n8n · Gemini AI · Social listening</sub><br>
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/ai-social-media-intelligence-monitor">Explore project</a></p>
 <br clear="all">
+<br>
 
 <p><a href="https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio"><img align="left" src="assets/editorial-v2/northstar.webp" width="390" alt="Architectural interior with intersecting steel"></a>
 <sub>AI &amp; AUTOMATION</sub><br>
-<strong><a href="https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio">Northstar Digital Studio</a></strong><br><br>
+<strong>Northstar Digital Studio</strong><br><br>
 Lead qualification and CRM automation with human oversight.<br><br>
-<sub>n8n · HubSpot · AI-assisted workflows</sub></p>
+<sub>n8n · HubSpot · AI-assisted workflows</sub><br>
+<a href="https://reginald-magtibay-portfolio.pages.dev/work/northstar-digital-studio">Explore project</a></p>
 <br clear="all">
+<br>
 
 [More regional marketing work](https://reginald-magtibay-portfolio.pages.dev/work/digital-marketing)
 
