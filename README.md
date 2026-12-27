@@ -52,7 +52,7 @@ First-author peer-reviewed research, *Corporate Communications: An International
 <summary>Image credits and methods</summary>
 
 - Heated Rivalry: Gabriel Hutchinson / WikiPortraits and Tara Taralynn / TKA201, via Wikimedia Commons (sources above). The modified portraits and composite artwork incorporating them remain CC BY-SA 4.0.
-- Macklemore: [Macklemore at Lollapalooza, timlukask](https://commons.wikimedia.org/wiki/File:Macklemore-Lollapalooza-timlukask.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped; editorial context, not a photo of the specific event analyzed. The adapted cover remains CC BY-SA 4.0.
+- Macklemore: Kristy Sparow / Getty Images, as credited on the [existing portfolio](https://reginald-magtibay-portfolio.pages.dev/). Cropped for editorial context. No Creative Commons license asserted.
 - Virtual humans: [existing portfolio photograph, Unsplash](https://images.unsplash.com/photo-1535223289827-42f1e9919769).
 - Porter Voice Collective: [Yana Druzhinina / Unsplash](https://unsplash.com/photos/zvMD7EfVjFI), existing portfolio photograph.
 - Be BiteSmart: [PNW Production / Pexels](https://www.pexels.com/photo/happy-mother-and-child-playing-with-their-pet-dog-7677733/).
