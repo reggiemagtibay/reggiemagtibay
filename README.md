@@ -41,7 +41,7 @@ Beyond the noise, outrage and assumptions of a divided internet.<br><br>
 <br clear="all">
 <br>
 
-<p><a href="https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans"><img align="left" src="assets/editorial-v2/virtual-humans.webp" width="390" alt="Person with a VR headset"></a>
+<p><a href="https://reginald-magtibay-portfolio.pages.dev/work/virtual-humans"><img align="left" src="assets/editorial-v2/virtual-humans-crop.webp" width="390" alt="Person with a VR headset"></a>
 <sub>PUBLISHED RESEARCH</sub><br>
 <strong>Anthropomorphism and Diversity in Virtual Humans</strong><br><br>
 What makes a virtual human feel trustworthy?<br><br>
